@@ -1,2 +1,32 @@
-IyBCZW5qaWUgQ2FyYW5vbyBCZW5qZWlGY2FyYW5vbwppbiBBbmRyb2lkIEVWIE9yZ2FuaXphdGlvbiBQcm9kdWN0IEVuZ2luZWVyCi0tLQoKUGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUgZXZlcnkgcGhvbmUKLS0tCgojIyBBb3V0IE1lCgoiYmVuaWVjYXJhbm9vIiBpcyBhIFByb2R1Y3QgRW5naW5lZXIgYXQgTWV0cm9uIElubm92YXRpb24gR3JvdXAoIG1ldHJvbi5pbyApLCBidWlsZGluZyBCSUwtR2hMaWdobGVpbnRlZ3JhdGlvbnMsIGJhY2tlbmQgc3lzdGVtcywgbW9iaWxlIGFwcHMsIGFuZCBBSSBpbnRlZ3JhdGlvbnMuIEJhc2VkIGluIENlYnUgQ2l0eSwgUGhpbGlwcGluZXMuCi0tLQoKIyMgVGVjaCBTdGFjayCgktIFBiSFAvTGFydmVsIAoJLSBWdWUuTjMgLyBSZWFjdAoJLSBLb3RsraWAvIEFuZHJvaWQgKEkNRSkKCQktIE5vZGUuanMgLyBFeHByZXNzLgoJLSBBRG8gLSBHTUNHU0ggSU5BTiBPdXQgTWFuYWdlbWVudCAtIEFSSSBpbnRlZ3JhdGlvbiAoQWdudXMgQUkgJiBNaW5NYXgpCgktIE9wZW5BIAojLSA5LS0tCgojIyBGZWF0dXJlZFByb2plY3RzCgkpICpjZ2FzaC1pbi1hbmQtb3V0LW1hbmFnZW1lbnQtbnV4dDMgKiBHQUNTSCBJbiBhbmQgT3V0IE1hbmFnZW1lbnQgQVBJICsgIFVJIChWdWUgMykKCQkgKiBhaS1rZXJib2FyZCAqIEFuZHJvaWQgSU1FKSB3aXRoIEFnZXNzIEFJICYgTmluaE1heCAtIGdyYW1tYXJseS1zdHlsZSBncmFtbWFyIGZpeGluZyAmIHRvbmUgcmV3cml0aW5nCgkJICogbGFyYXZlbC1vcGVuYWktcGhwLWNsaWVudCAqIExhcmF2ZWwgdXNpbmcgb3BlbkFJLXBocCBjbGllbnQgaW50ZWdyYXRpb24KCQkgKiBjaGF0Z3B0LWxhcmF2ZWwgKiBDaGF0R1BUIyBMYXJhZmVsIGludGVncmF0aW9uCgkJICogZ3JhbW1hcmx5LWNocm9tZS1leHRlbnNpb24gKiBDaHJvbWUgZXh0ZW5zaW9uIGZvciBHTllu
-b3JyYW1wb3J5LXN0eWxlIGdyYW1tYXJpYyBmaXhpbmcKCQkgKiBBbmRyb2lkLWFwcC1sYXVuY2hlciogQW5kcm9pZCBhcHAgbGF1bmNoZXIKLS0tCgojIyBMZXRnXyBTb3BfIEdpdEh1YgoJaHR0cHM6Ly9naXRodWIuY29tL2JlbmppZWNhcmFub28vYmVuamllY2FyYW5vbwotLS0KCi0tLS0KIyBDcnRlZCBieSBCZW5qaWUgQ2FyYW5vby4gSm9pbiBTZWN0ZW1iZXIgMjAxMi4=
+# Hi, I'm Benjie Caranoo 👋
+
+**Product Engineer at Metron Innovation Group** — based in Cebu City, Philippines.
+
+I build backend systems, mobile apps, and AI-powered integrations.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Backend:** PHP · Laravel · Node.js · Express
+- **Frontend:** Vue 3 · Nuxt 3 · React · Tailwind CSS
+- **Mobile:** Kotlin · Android SDK
+- **AI & Integrations:** OpenAI API · Agnes AI · MiniMax
+
+---
+
+## 🚀 Featured Projects
+
+- **[gcash-in-and-out-management-nuxt3](https://github.com/benjiecaranoo/gcash-in-and-out-management-nuxt3)** — Nuxt 3 & Vue 3 frontend for GCash cash-in/cash-out transaction management.
+- **[gcash-in-and-out-management-api](https://github.com/benjiecaranoo/gcash-in-and-out-management-api)** — Laravel 11 REST API backend with Sanctum authentication and versioned endpoints.
+- **[ai-keyboard](https://github.com/benjiecaranoo/ai-keyboard)** — Android IME keyboard with Grammarly-style grammar fixing, tone rewriting, and AI text generation powered by Agnes AI & MiniMax.
+- **[grammarly-chrome-extension](https://github.com/benjiecaranoo/grammarly-chrome-extension)** — Chrome extension for grammar checking, tone rewriting, and prompt-based text generation.
+- **[chatgpt-laravel](https://github.com/benjiecaranoo/chatgpt-laravel)** — Laravel application integrated with OpenAI's ChatGPT API.
+
+---
+
+## 📫 Connect
+
+- **LinkedIn:** [linkedin.com/in/benjie-caranoo](https://www.linkedin.com/in/benjie-caranoo/)
+- **Facebook:** [facebook.com/benjie.caranoo](https://www.facebook.com/benjie.caranoo/)
+- **Email:** caranoobenjie@gmail.com
